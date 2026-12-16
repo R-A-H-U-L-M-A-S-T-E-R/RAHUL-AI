@@ -32,7 +32,7 @@ Before deployment, you must fork this repository to your GitHub account!
 Scan the QR code using your WhatsApp linked devices to generate your session string.
 
 <div align="center">
-  <a href="https://x-bot-md-qr.koyeb.app" target="_blank">
+  <a href="https://xbotsession.aswinsparky.qzz.io/dashboard/session" target="_blank">
     <img src="https://img.shields.io/badge/🔥_SCAN_QR_SERVER_1-ff0055?style=for-the-badge&logo=scan&logoColor=white&labelColor=00f3ff" alt="Scan QR">
   </a>
 </div>
